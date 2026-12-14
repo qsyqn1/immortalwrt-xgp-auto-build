@@ -106,7 +106,7 @@ fi
 # 替换为满足 Tailscale 要求的 Go 工具链
 rm -rf feeds/packages/lang/golang
 # 克隆 Go 1.27.x 工具链仓库到对应位置
-git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
+# git clone https://github.com/sbwml/packages_lang_golang -b 27.x feeds/packages/lang/golang
 # 2. 强力清除 ImmortalWrt 自带的旧版 v2ray-geodata 和 mosdns
 # 使用 feeds 命令卸载可以防止软链接残留
 ./scripts/feeds uninstall v2ray-geodata mosdns luci-app-mosdns || true
